@@ -138,6 +138,7 @@ def _real_metrics():
     ("revision__whole_selection", revision_report.whole_selection_table),
     ("revision__whole_selection_intervals", revision_report.whole_selection_intervals_table),
     ("revision__decision_intervals", revision_report.decision_intervals_table),
+    ("revision__large_selection_intervals", revision_report.large_selection_intervals_table),
     ("revision__robustness", revision_report.robustness_table),
     ("revision__bias", revision_report.bias_table),
 ])

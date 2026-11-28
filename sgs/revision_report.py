@@ -144,6 +144,33 @@ def whole_selection_intervals_table(rep, rev) -> str:
         *rows[:-1], r"\bottomrule", r"\end{longtable}", ""])
 
 
+def large_selection_intervals_table(rep, rev) -> str:
+    """The whole test set and the selection range on the large test sets, every arm and ablation, Welch.
+
+    Added in the second round of review, post hoc: these readings were not declared. On T-stratL every point lies
+    in the selection range, so its two columns coincide."""
+    comps = {(c["family"], c["test"], c["measure"], c["first"]): c
+             for c in rev["large_tests"]["comparisons"]
+             if c["second"] == "B" and c["scale"] == "log-rmse"}
+    rows = []
+    for arm in ARMS:
+        for f, t in CELLS:
+            cell = f"{f.upper()}, {t.split('-')[1]}"
+            vals = [comps.get((f, LARGE[t], m, arm)) for m in ("all", "selection-range")]
+            txt = " & ".join("--" if c is None else _iv(c["diff"], c["ci"]) for c in vals)
+            rows.append(f"{_tex_arm(arm) if (f, t) == CELLS[0] else ''} & {cell} & {txt} \\\\")
+        rows.append(r"\addlinespace")
+    return "\n".join([
+        r"\begin{longtable}{llcc}",
+        r"\caption{The whole test set and the selection range on the large test sets (natural: T-natL; stratified: "
+        r"T-stratL): log-RMSE of every arm minus B's, mean over $r_1$--$r_5$, with the 95\% Welch interval. Post hoc, "
+        r"added in the second round of review; these readings were not declared. T-stratL lies entirely within the "
+        r"selection range, so its two columns coincide.}\label{tab:rev:large-selection-intervals}\\",
+        r"\toprule", r"Arm & Cell & Whole test set & Selection range \\", r"\midrule", r"\endfirsthead",
+        r"\toprule", r"Arm & Cell & Whole test set & Selection range \\", r"\midrule", r"\endhead",
+        *rows[:-1], r"\bottomrule", r"\end{longtable}", ""])
+
+
 def decision_intervals_table(rep, rev) -> str:
     base = rev["robustness"]["baseline"]
     boot = {(c["family"], c["test"], c["first"]): c for c in rev["bootstrap"]["comparisons"]
@@ -241,5 +268,6 @@ def run() -> None:
     _write("revision__whole_selection", whole_selection_table(rep, rev))
     _write("revision__whole_selection_intervals", whole_selection_intervals_table(rep, rev))
     _write("revision__decision_intervals", decision_intervals_table(rep, rev))
+    _write("revision__large_selection_intervals", large_selection_intervals_table(rep, rev))
     _write("revision__robustness", robustness_table(rep, rev))
     _write("revision__bias", bias_table(rep, rev))
