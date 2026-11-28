@@ -147,7 +147,7 @@ def whole_selection_intervals_table(rep, rev) -> str:
 def large_selection_intervals_table(rep, rev) -> str:
     """The whole test set and the selection range on the large test sets, every arm and ablation, Welch.
 
-    Added in the second round of review, post hoc: these readings were not declared. On T-stratL every point lies
+    Added for the research article's revision, post hoc: these readings were not declared. On T-stratL every point lies
     in the selection range, so its two columns coincide."""
     comps = {(c["family"], c["test"], c["measure"], c["first"]): c
              for c in rev["large_tests"]["comparisons"]
@@ -164,7 +164,7 @@ def large_selection_intervals_table(rep, rev) -> str:
         r"\begin{longtable}{llcc}",
         r"\caption{The whole test set and the selection range on the large test sets (natural: T-natL; stratified: "
         r"T-stratL): log-RMSE of every arm minus B's, mean over $r_1$--$r_5$, with the 95\% Welch interval. Post hoc, "
-        r"added in the second round of review; these readings were not declared. T-stratL lies entirely within the "
+        r"added in revision; these readings were not declared. T-stratL lies entirely within the "
         r"selection range, so its two columns coincide.}\label{tab:rev:large-selection-intervals}\\",
         r"\toprule", r"Arm & Cell & Whole test set & Selection range \\", r"\midrule", r"\endfirsthead",
         r"\toprule", r"Arm & Cell & Whole test set & Selection range \\", r"\midrule", r"\endhead",
