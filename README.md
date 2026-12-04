@@ -235,7 +235,11 @@ for the further sets, or version 1.0,
 and, when you use the curated deposit, its version 1.1,
 [10.5281/zenodo.24405957](https://doi.org/10.5281/zenodo.24405957), or version 1.0,
 [10.5281/zenodo.24088012](https://doi.org/10.5281/zenodo.24088012);
-`CITATION.cff` holds all four. Each release of the code is archived on Zenodo, and
+`CITATION.cff` holds all four. Whoever uses the curated deposit also cites its data
+descriptor: Teodoru, I.-B., Aniculăesi, M. and Lungu, I. (2026), *A Curated Dataset of Slope Stability Analyses of Homogeneous Drained Slopes Using the Bishop Simplified Method*,
+*Data* **11**(12), 317, [10.3390/data11120317](https://doi.org/10.3390/data11120317).
+
+Each release of the code is archived on Zenodo, and
 the repository with its full history on Software Heritage.
 
 ## License

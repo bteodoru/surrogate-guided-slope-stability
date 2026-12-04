@@ -19,6 +19,12 @@
   ],
   "related_identifiers": [
     {
+      "relation": "references",
+      "identifier": "10.3390/data11120317",
+      "scheme": "doi",
+      "resource_type": "publication-datapaper"
+    },
+    {
       "relation": "isSupplementTo",
       "identifier": "10.3390/make8120422",
       "scheme": "doi",

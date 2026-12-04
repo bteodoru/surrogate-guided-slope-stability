@@ -38,6 +38,25 @@ references:
     start: 422
     year: 2026
     doi: 10.3390/make8120422
+  - type: article
+    title: "A Curated Dataset of Slope Stability Analyses of Homogeneous Drained Slopes Using the Bishop Simplified Method"
+    authors:
+      - family-names: Teodoru
+        given-names: Iancu-Bogdan
+        orcid: "https://orcid.org/0000-0001-8298-9374"
+      - family-names: Aniculăesi
+        given-names: Mircea
+        orcid: "https://orcid.org/0000-0002-1900-5819"
+      - family-names: Lungu
+        given-names: Irina
+        orcid: "https://orcid.org/0000-0003-0963-7027"
+    journal: "Data"
+    volume: 11
+    issue: "12"
+    start: 317
+    year: 2026
+    doi: 10.3390/data11120317
+    notes: "Data descriptor of the curated deposit; cite it when you use that deposit."
   - type: data
     title: "Factor of safety of homogeneous drained slopes: Bishop simplified analyses from a study of response-balanced sampling for surrogate models"
     authors:
