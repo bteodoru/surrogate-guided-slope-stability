@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite it as below; if you use the data, cite the data deposit as well."
+message: "If you use this code, please cite it as below, together with the research article listed under references; if you use the data, cite the data deposit as well."
 type: software
 title: "sgs: response-balanced sampling for slope-stability surrogate models (analysis code)"
 version: 1.3.0
@@ -17,7 +17,28 @@ keywords:
   - Latin hypercube sampling
   - factor of safety
 references:
-  - type: dataset
+  - type: article
+    title: "Response-Balanced Sampling Relocates Rather than Improves Accuracy in Slope-Stability Surrogates Under a Fixed Simulation Budget"
+    authors:
+      - family-names: Teodoru
+        given-names: Iancu-Bogdan
+        orcid: "https://orcid.org/0000-0001-8298-9374"
+      - family-names: Amelio
+        given-names: Alessia
+        orcid: "https://orcid.org/0000-0002-3568-636X"
+      - family-names: Aniculăesi
+        given-names: Mircea
+        orcid: "https://orcid.org/0000-0002-1900-5819"
+      - family-names: Lungu
+        given-names: Irina
+        orcid: "https://orcid.org/0000-0003-0963-7027"
+    journal: "Machine Learning and Knowledge Extraction"
+    volume: 8
+    issue: "12"
+    start: 422
+    year: 2026
+    doi: 10.3390/make8120422
+  - type: data
     title: "Factor of safety of homogeneous drained slopes: Bishop simplified analyses from a study of response-balanced sampling for surrogate models"
     authors:
       - family-names: Teodoru
@@ -25,7 +46,7 @@ references:
         orcid: "https://orcid.org/0000-0001-8298-9374"
     doi: 10.5281/zenodo.23618253
     license: CC-BY-4.0
-  - type: dataset
+  - type: data
     title: "Factor of safety of homogeneous drained slopes: Bishop simplified analyses from a study of response-balanced sampling for surrogate models"
     version: "1.1"
     authors:
@@ -34,7 +55,7 @@ references:
         orcid: "https://orcid.org/0000-0001-8298-9374"
     doi: 10.5281/zenodo.24374247
     license: CC-BY-4.0
-  - type: dataset
+  - type: data
     title: "A curated dataset of slope stability analyses of homogeneous drained slopes using the Bishop simplified method"
     authors:
       - family-names: Teodoru
@@ -42,7 +63,7 @@ references:
         orcid: "https://orcid.org/0000-0001-8298-9374"
     doi: 10.5281/zenodo.24088012
     license: CC-BY-4.0
-  - type: dataset
+  - type: data
     title: "A curated dataset of slope stability analyses of homogeneous drained slopes using the Bishop simplified method"
     version: "1.1"
     authors:

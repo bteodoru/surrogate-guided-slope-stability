@@ -8,6 +8,10 @@ factor-of-safety (FOS) distribution of the training set over the selection range
 [0.5, 6.0]. The study calls this strategy *response-balanced sampling* and
 compares it, at the same budget, against continued Latin hypercube sampling.
 
+The research article is *Response-Balanced Sampling Relocates Rather than Improves Accuracy in Slope-Stability Surrogates Under a Fixed Simulation Budget*,
+*Machine Learning and Knowledge Extraction* **8**(12), 422,
+[10.3390/make8120422](https://doi.org/10.3390/make8120422).
+
 The solved analyses are on Zenodo,
 [10.5281/zenodo.23618253](https://doi.org/10.5281/zenodo.23618253); how to cite
 the code and the data is in `CITATION.cff` and in the section [Citing](#citing).
@@ -218,6 +222,11 @@ the study (Claude Code): terminology, the
 disciplines of the analysis and the wording the results allow.
 
 ## Citing
+
+Cite the research article: Teodoru, I.-B., Amelio, A., Aniculăesi, M. and Lungu, I.
+(2026), *Response-Balanced Sampling Relocates Rather than Improves Accuracy in Slope-Stability Surrogates Under a Fixed Simulation Budget*,
+*Machine Learning and Knowledge Extraction* **8**(12), 422,
+[10.3390/make8120422](https://doi.org/10.3390/make8120422).
 
 Cite the code by its Zenodo record and, when you use the data, the data
 deposit: version 1.1, [10.5281/zenodo.24374247](https://doi.org/10.5281/zenodo.24374247),

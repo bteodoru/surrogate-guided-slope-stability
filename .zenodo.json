@@ -20,6 +20,12 @@
   "related_identifiers": [
     {
       "relation": "isSupplementTo",
+      "identifier": "10.3390/make8120422",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "isSupplementTo",
       "identifier": "10.5281/zenodo.23618253",
       "scheme": "doi",
       "resource_type": "dataset"
